@@ -19,7 +19,7 @@
 
 **KrishiLogix** is a prototype built for **Smart India Hackathon**, designed to bring **transparency and fairness** to the agricultural supply chain — connecting farmers directly to consumers with full **traceability** from farm to fork. The goal: fairer prices for farmers, and verified, trustworthy sourcing for buyers.
 
-> *Replace this paragraph with your actual problem statement and SIH track/category — judges and viewers look for this first.*
+> *AI-Driven Market intelligence and Aggregation Platform for Smallholder Farmers.*
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-1B4332?style=flat-square&logo=html5&logoColor=white" />
@@ -31,7 +31,7 @@
 
 ### 🎯 Problem Statement
 
-> *Add the official SIH problem statement number and description here — e.g. "SIH1234: Lack of transparency and fair pricing in agricultural supply chains."*
+> **Krishilogix**: *AI-Driven Market intelligence and Aggregation Platform for Smallholder Farmers."*
 
 ---
 
@@ -75,7 +75,7 @@
 
 ### 👥 Team
 
-> *Add your team name and member names here — SIH judging is team-based, so this section matters.*
+> *Innovatrix*
 
 ---
 
