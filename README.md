@@ -68,7 +68,8 @@
 
 > 📸 For a hackathon prototype, a quick walkthrough GIF/video showing the user flow (farmer → traceability → consumer) is far more convincing than screenshots alone — this is often what judges look for first.
 ```md
-![Demo](./demo.gif)
+![Demo](<img width="400" height="225" alt="gif" src="https://github.com/user-attachments/assets/54d64a06-e9e0-40ea-b710-067df0dc2d7c" />
+)
 ```
 
 ---
